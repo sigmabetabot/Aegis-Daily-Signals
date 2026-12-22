@@ -1,4 +1,4 @@
-### Aegis 5-Asset Daily Positions [2026-12-18]
+### Aegis 5-Asset Daily Positions [2026-12-22]
 
 💰 TQQQ       :  5.0%
 💰 UDOW       :  5.0%
